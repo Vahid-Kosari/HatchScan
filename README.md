@@ -1,10 +1,10 @@
-## HATCHSCAN V2.2.3 — Windows / AutoCAD 2025
-#### Detection engine unchanged from V2.2.2. Use a dedicated Python 3.12 venv.
+## HATCHSCAN V2.2.4 — Windows / AutoCAD 2025
+#### Detection engine changed to V2.2.4. Use a dedicated Python 3.12 venv.
 python -m pip install -r requirements.txt
 python batch.py Input Reports
 Review reports before applying:
 python batch.py Input Reports --output Cleaned --format both
-Resume a V2.2.3 batch with matching SHA256 receipts:
+Resume a V2.2.4 batch with matching SHA256 receipts:
 python batch.py Input Reports --output Cleaned --format both --resume
 Conversion only (no deletion or cleaning):
 python batch.py RecoveryInput --convert-only --output RecoveryOutput --format dwg
